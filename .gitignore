@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+.vercel/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.local-settings.json
+.local-settings.*.tmp
